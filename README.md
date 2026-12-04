@@ -35,7 +35,7 @@ for (float timer = 5f; timer > 0; timer -= Time.deltaTime)
 The waits dont do anything. Each loop only moves the loading stock line chart and waits. All real
 loads (the scenes and level sections) has its own check that waits until its done, so nothing relies on
 the countdowns. The IK cooldown happens behind the loading screen, and comparing restarts frame by frame
-Baldie spawns and lands exactly the same with and without it so we can safly skip this too Im not 100% on this one though as I didnt fully understand the purpose of it.
+Baldie spawns and lands exactly the same with and without it so we can safely skip this too Im not 100% on this one though as I didnt fully understand the purpose of it.
 
 ### What the mod does
 The mod makes each `timer` start at 0, so each loop ends straight away. Nothing else is changed.

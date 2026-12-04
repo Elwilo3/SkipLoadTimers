@@ -31,7 +31,7 @@ Each wait is a loop like this one:
 for (float timer = 5f; timer > 0; timer -= Time.deltaTime)
 ```
 
-### Can skip these waits? 
+### Can we skip these waits? 
 The waits dont do anything. Each loop only moves the loading stock line chart and waits. All real
 loads (the scenes and level sections) has its own check that waits until its done, so nothing relies on
 the countdowns. The IK cooldown happens behind the loading screen, and comparing restarts frame by frame

@@ -13,8 +13,8 @@ namespace SkipLoadTimers
         void Awake()
         {
             Harmony harmony = new Harmony("com.palmblom.skiploadtimers");
+            // We could remove the 1 s IK cooldown too. I'm 99% sure it does nothing, but I can't tell what its purpose is, so we keep it just in case.
             Patch(harmony, "Isto.Core.Game.GameState, Isto.Core", "<StartGameRoutine>");
-            Patch(harmony, "Isto.GTW.GTWGameState, Assembly-CSharp", "<FinalizeLoading>");
         }
 
         static void Patch(Harmony harmony, string type, string routine)
